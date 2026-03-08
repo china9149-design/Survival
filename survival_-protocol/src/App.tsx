@@ -149,7 +149,7 @@ const Hero = () => {
 
         <div className="flex flex-col items-center gap-6">
           <a 
-            href="https://opensea.io/"
+            href="https://opensea.io/collection/survival-is-not-guaranteed"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative bg-white text-black px-16 py-6 rounded-none font-display font-bold text-sm uppercase tracking-[0.3em] hover:bg-white/90 transition-all overflow-hidden block"
